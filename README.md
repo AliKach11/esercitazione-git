@@ -1,1 +1,5 @@
-# Esercitazione Git - main
+<<<<<<< HEAD
+# Esercitazione Git
+=======
+# Esercitazione Git
+>>>>>>> sviluppo
