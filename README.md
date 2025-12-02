@@ -1,3 +1,1 @@
-# Esercitazione Git
-
-kachar
+# Esercitazione Git - sviluppo
